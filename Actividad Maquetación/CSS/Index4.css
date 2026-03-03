@@ -1,0 +1,26 @@
+body{
+    margin: 0%;
+    padding: 0%;
+}
+
+#partesuperior {
+    width: 100%;
+    margin: auto;
+}
+
+.arriba{
+    border: 5px solid;
+    background-color: red;
+    height: 100px;
+}
+
+#cuadros{
+    display: flex;
+    width: 100%;
+    margin: auto;
+}
+
+.primero {
+    border: black 5px solid;
+    
+}

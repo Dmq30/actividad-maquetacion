@@ -1,0 +1,63 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+#encabezado {
+    width: 100%;
+    margin: 0%;
+    padding: 0%;
+    border: black 5px solid;
+}
+
+.azul {
+    background-color: blue;
+    height: 100px;
+}
+
+#tres_cuadros {
+    display: flex;
+    width: 100%;
+    margin: auto;
+
+}
+
+.morado1 {
+    border: black 5px solid;
+    height: 100px;
+    width: 10px;
+}
+.morado1 {
+    border:black 5px solid;
+    background-color: blueviolet;
+    width: 33%;
+    height: 1010px;
+    left: 10%;
+    
+
+}
+
+.rojo {
+    width: 33%;
+    background-color: red ;
+    height: auto;
+    border:black 5px solid;
+    
+}
+
+.morado2 {
+    border: black 5px solid;
+    background-color: blueviolet;
+    width: 33%;
+    height: auto;
+}
+
+#parte_abajo {
+    width: 100%;
+    margin: auto;
+}
+
+.naranja {
+    border: black 5px solid;
+    background-color: orange;
+    height: 100px;
+}
