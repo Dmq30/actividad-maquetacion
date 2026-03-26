@@ -22,5 +22,51 @@ body{
 
 .primero {
     border: black 5px solid;
-    
+    height:45pc;
+    background-color: greenyellow;
+    width: 20%;
+}
+.segundo {
+    border: black 5px solid;
+    height: 45pc;
+    background-color: blue;
+    width: 45%;
+}
+#cuadro_dividido {
+    margin: auto;
+    width: 100%;
+    height: 100%;
+}
+
+.superior{
+    border: black 5px solid;
+    height: 232px;
+    width: 45pc;
+    background-color: blueviolet;
+}
+
+.medio {
+        border: black 5px solid;
+    height: 234px;
+    width: 45pc;
+    background-color: blueviolet;
+
+}
+
+.inferior {
+    border: black 5px solid;
+    height: 234px;
+    width: 45pc;
+    background-color: blueviolet;
+}
+
+#parteinferior {
+    margin: 0%;
+    width: 100%;
+}
+
+.abajo {
+    border: 5px solid;
+    background-color: orange;
+    height: 100px;
 }

@@ -1,0 +1,29 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+#cabeza{
+    width: 99.5%;
+    height: 127px;
+    background-color: rgb(65, 104, 222);
+    border:black 1.5mm solid;
+}
+#cuello{
+    width: 99.5%;
+    height: 65px;
+    background-color: rgb(207, 74, 74);
+    border:black 1.5mm solid;
+}
+#torso{
+    width: 99.5%;
+    height: 555px;
+    background-color: rgb(150, 108, 230);
+    border:black 1.5mm solid;
+}
+#pie{
+
+    width: 99.5%;
+    height: 127px;
+    background-color: rgb(255, 151, 33);
+    border:black 1.5mm solid;
+}
